@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mittens for Pip — a tiny point &amp; click adventure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="frame">
+  <div id="stage">
+    <div id="scene"></div>
+    <div id="fuwa" aria-label="Fuwa">
+      <svg viewBox="0 0 120 130" width="100%" height="100%">
+        <ellipse cx="60" cy="70" rx="42" ry="46" fill="#f6c6d8"/>
+        <circle cx="34" cy="26" r="14" fill="#f6c6d8"/>
+        <circle cx="86" cy="26" r="14" fill="#f6c6d8"/>
+        <ellipse cx="60" cy="66" rx="30" ry="32" fill="#fdf3e3"/>
+        <circle cx="49" cy="60" r="4.6" fill="#26221f"/>
+        <circle cx="71" cy="60" r="4.6" fill="#26221f"/>
+        <path d="M54 74 Q60 79 66 74" stroke="#26221f" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <ellipse cx="40" cy="70" rx="5.5" ry="3.6" fill="#f2a7bb" opacity="0.8"/>
+        <ellipse cx="80" cy="70" rx="5.5" ry="3.6" fill="#f2a7bb" opacity="0.8"/>
+        <path d="M28 96 Q60 108 92 96 L92 106 Q60 118 28 106 Z" fill="#b48ec7"/>
+        <path d="M84 100 q14 4 12 16 q-10 2 -14 -6 Z" fill="#d9a0b6"/>
+        <circle cx="95" cy="118" r="5" fill="#e9bfd0"/>
+        <ellipse cx="42" cy="122" rx="10" ry="5" fill="#f0b9cd"/>
+        <ellipse cx="78" cy="122" rx="10" ry="5" fill="#f0b9cd"/>
+      </svg>
+    </div>
+    <div id="tooltip"></div>
+    <div id="title-screen">
+      <div class="title-card">
+        <h1>Mittens for Pip</h1>
+        <p class="tagline">A tiny point &amp; click adventure about a promise, a snowman,<br>and two very lost mittens.</p>
+        <div class="howto">
+          <h2>How to play</h2>
+          <ul>
+            <li><b>Click</b> a glowing spot — Fuwa walks there and looks, takes or talks.</li>
+            <li><b>Talk</b> to Grandma Hoot and Pip: they remember what you have done.</li>
+            <li><b>Pick up</b> things into your bag, click a bag item, then click where to use it.</li>
+            <li>Find <b>both mittens</b> before dusk and bring them to Pip on the porch.</li>
+          </ul>
+        </div>
+        <button id="start-btn" type="button">Start the morning</button>
+        <p class="hint">Mouse only · sound-free · about 3 minutes</p>
+      </div>
+    </div>
+    <div id="end-screen" class="hidden">
+      <div class="title-card">
+        <h1>The Lanterns Are Lit</h1>
+        <p class="tagline">Pip waves with both mittens as the Winter Festival begins.<br>A promise kept is the warmest thing of all.</p>
+        <p id="end-stats" class="tagline"></p>
+        <button id="again-btn" type="button">Play again</button>
+      </div>
+    </div>
+  </div>
+  <div id="dialogue" class="hidden">
+    <div id="speaker"></div>
+    <div id="line"></div>
+    <div id="next-hint">click ▸</div>
+  </div>
+  <div id="inventory">
+    <span id="inv-label">Fuwa's bag</span>
+    <div id="slots"></div>
+    <span id="objective">Objective: find Pip's two lost mittens</span>
+  </div>
+</div>
+<script src="scenes.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
